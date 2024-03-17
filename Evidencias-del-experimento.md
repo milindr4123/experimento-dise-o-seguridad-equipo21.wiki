@@ -1,0 +1,3 @@
+# Evidencias del experimento
+
+[video de pruebas usando JMeter](https://uniandes.sharepoint.com/:v:/s/ProcesodeDesarrollogil/ERcBdK0WMNpKuuIbK01qvrYB8bJZwc-c5TcyDXAVW_-U5Q?e=Gq1WMc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
